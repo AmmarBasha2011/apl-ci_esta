@@ -1,0 +1,20 @@
+{
+  "name": "ci_esta",
+  "package": "ci-esta",
+  "version": "1.0.0",
+  "title": "مكتبة ci_esta للغة APL",
+  "description": "مكتبة ci_esta للغة APL. كلمات عربية للغة APL تلف حزمة ci_esta.",
+  "entry": "ci_esta_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ci-esta"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ci_esta"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ci_esta"
+}
