@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة ci_esta للغة APL
 
 مكتبة ci_esta للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ci_esta`.
